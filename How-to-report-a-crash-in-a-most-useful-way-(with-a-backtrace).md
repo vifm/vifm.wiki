@@ -1,3 +1,5 @@
+## Obsolete page, please see [this page on a new Wiki at wiki.vifm.info](http://wiki.vifm.info/index.php?title=How_to_report_a_crash_in_a_most_useful_way_(with_a_backtrace)).
+
 1. Start debugging session using `gdb`.
 
   Run `gdb vifm` or `gdb ./vifm` (if debugging version that is not installed) in shell.
