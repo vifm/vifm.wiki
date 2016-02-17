@@ -14,4 +14,4 @@ This page serves as a structured index for navigation among all pages on this wi
 
 ### Tips
 * Selecting files: mapped to 't' by default.
-* Navigate to the same location on the other panel: ??? how to do that?
+* Navigate to the same location on the other panel: command: sync
