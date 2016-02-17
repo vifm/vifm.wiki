@@ -7,3 +7,7 @@ This page serves as a structured index for navigation among all pages on this wi
 ### Reporting bugs
 
 * [How to report a crash in a most useful way (with a backtrace)](How to report a crash in a most useful way (with a backtrace)).
+
+
+### Tips
+* Selecting files: mapped to 't' by default.
